@@ -841,6 +841,10 @@ If you find this work useful, please consider citing:
 
    *Ouellette, Simon and Pfister, Rolf and Jud, Hansueli*
 
+1. **Adversarial Math Word Problem Generation** `EMNLP 2024 Findings` [[paper]](https://aclanthology.org/2024.findings-emnlp.292/) [[code]](https://github.com/ruoyuxie/adversarial_mwps_generation)
+
+   *Xie, Roy and Huang, Chengxuan and Wang, Junlin and Dhingra, Bhuwan*
+
 ## Reasoning in Embodied Environments
 
 ### 1D - Text Based
