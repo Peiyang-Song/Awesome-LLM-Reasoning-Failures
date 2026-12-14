@@ -54,6 +54,10 @@ If you find this work useful, please consider citing:
 
 ## Relevant Surveys & Benchmarks for Reasoning Failures
 
+1. **PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs** `arXiv 2026` [[paper]](https://arxiv.org/abs/2611.17610) [[code]](https://github.com/mahmoudsajjadi/pace)
+
+   *Mohammadabadi, Seyed Mahmoud Sajjadi*
+
 1. **Large Language Model Reasoning Failures** `TMLR 2026` [[paper]](https://www.arxiv.org/abs/2602.06176)
 
    *Song, Peiyang and Han, Pengrui and Goodman, Noah*
