@@ -54,6 +54,10 @@ If you find this work useful, please consider citing:
 
 ## Relevant Surveys & Benchmarks for Reasoning Failures
 
+1. **Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails** `arXiv 2026` [[paper]](https://arxiv.org/abs/2612.11826)
+
+   *Frey, Tim and Schmitt, Christian*
+
 1. **PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs** `arXiv 2026` [[paper]](https://arxiv.org/abs/2611.17610)
 
    *Mohammadabadi, Seyed Mahmoud Sajjadi*
