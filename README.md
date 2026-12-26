@@ -1120,6 +1120,10 @@ If you find this work useful, please consider citing:
 
    *Sun, Youran and Ren, Xingyu and Yi, Chugang and Zhang, Kejia and Wu, Di and Cao, Yingkang and Zhou, Allen and Ye, Jianping and Liu, Suying and Guo, Jiaxuan and Du, Jianda and Ye, Weicheng and Liu, Kecheng and Zhang, Hefan and Wang, Haixin and Xiao, Jie and Yang, Eric and Yang, Haizhao*
 
+1. **Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review** `arXiv preprint` [[paper]](https://arxiv.org/abs/2612.32959)
+
+   *Chen, Zihan and Mu, Di*
+
 ## Citation
 
 If you find our work useful, please consider citing [our paper](https://www.arxiv.org/abs/2602.06176):
