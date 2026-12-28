@@ -25,7 +25,7 @@ If you find this work useful, please consider citing:
 <details>
   <summary>🗂️ <b>Table of Contents</b></summary>
   <ol>
-    <li><a href="#surveys">Surveys</a></li>
+    <li><a href="#relevant-surveys--benchmarks-for-reasoning-failures">Surveys</a></li>
     <li><a href="#informal-reasoning---intuitive-cognition-and-social-behavior">Informal Reasoning - Intuitive Cognition and Social Behavior</a></li>
       <ul>
         <li><a href="#individual-cognitive-skills-and-biases">Individual Cognitive Skills and Biases</a></li>
