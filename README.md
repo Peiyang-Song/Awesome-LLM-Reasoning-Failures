@@ -204,6 +204,10 @@ If you find this work useful, please consider citing:
 
    *Shafiei, Mohammadamin and Saffari, Hamidreza and Moosavi, Nafise Sadat*
 
+1. **The Asymmetric Burden of Proof: LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark** `Working paper 2026` [[paper]](https://doi.org/10.5281/zenodo.18867694)
+
+   *Bosch, Rolando*
+
 1. **Verbosity bias in preference labeling by large language models** `arXiv preprint` [[paper]](https://arxiv.org/abs/2310.10076)
 
    *Saito, Keita and Wachi, Akifumi and Wataoka, Koki and Akimoto, Youhei*
